@@ -2,7 +2,7 @@
 
 Principal Site Reliability Engineer | Seattle, WA
 
-I build SRE practices from scratch — observability platforms, incident management systems, and automation that eliminates toil across engineering organizations.
+I build SRE practices from scratch - observability platforms, incident management systems, and automation that eliminates toil across engineering organizations.
 
 ## What I Work With
 
