@@ -19,10 +19,6 @@ I build SRE practices from scratch - observability platforms, incident managemen
 
 - [**job-hunter**](https://github.com/jetnyyanks-sudo/job-hunter) — Automated job scraper + AI scoring engine. Scrapes 7 sources daily, scores with Kiro, sends Gmail notifications. Zero API cost.
 
-## Background
-
-5+ years building SRE from zero at Texas Mutual Insurance. Previously Technical Product Owner at Dell Technologies leading offshore engineering teams. BS Systems Engineering, George Mason University.
-
 ---
 
 Open to Principal/Staff SRE roles — remote or Seattle area.
